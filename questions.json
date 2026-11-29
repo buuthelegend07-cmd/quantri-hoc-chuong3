@@ -1,0 +1,1922 @@
+[
+  {
+    "id": 1,
+    "question": "Công ty C & D có phản ứng chậm với những thay đổi bên ngoài, ra quyết định tập trung và sự phối hợp kém. Nó có khả năng được tổ chức theo cơ cấu",
+    "options": [
+      "Theo tuyến chức năng",
+      "Theo tuyến bộ phận",
+      "Trên cơ sở tiếp cận theo mạng lưới ảo",
+      "Trên cơ sở tiếp cận theo đội"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 2,
+    "question": "Các trách nhiệm thuộc về bán hàng được chia thành các khu vực Tây Nam, miền Nam, miền Bắc và miền Tây có thể là ví dụ minh họa cho hình thức phân chia bộ phận …………..",
+    "options": [
+      "Theo địa lý",
+      "Theo khách hàng",
+      "Theo sản phẩm",
+      "Theo quá trình"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 3,
+    "question": "Nhóm bộ phận chế tạo máy tập thể thao vào một khu vực, may quần áo nam giới vào một bộ phận, và sản xuất mỹ phẩm vào một bộ phận khác là ví dụ minh họa cho hình thức hình thành bộ phận nào",
+    "options": [
+      "Theo sản phẩm.",
+      "Theo quá trình.",
+      "Theo khách hàng.",
+      "Theo địa lý."
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 4,
+    "question": "Công việc nào dưới đây không nằm trong các bước của quá trình ủy quyền?",
+    "options": [
+      "Dự toán chi phí",
+      "Chọn người và giao nhiệm vụ",
+      "Xác định kết quả mong muốn",
+      "Giao quyền hạn và các điều kiện cần thiết để thực hiện các nhiệm vụ đó."
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 5,
+    "question": "Sơ đồ cơ cấu tổ chức",
+    "options": [
+      "Tất cả các phương án trên đều đúng",
+      "Là một sự thể hiện trực quan cấu trúc của tổ chức",
+      "Các chi tiết về các mối quan hệ báo cáo chính thức tồn tại trong tổ chức",
+      "Cho thấy các đặc điểm của cấu trúc theo chiều dọc của tổ chức"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 6,
+    "question": "Công tác tổ chức có vai trò quan trọng vì nó liên quan đến việc",
+    "options": [
+      "Triển khai thực hiện tất cả các kế hoạch của tổ chức",
+      "Kiểm tra, giám sát việc thực hiện các kế hoạch của tổ chức",
+      "Điều khiển, dẫn dắt nhân viên hoàn thành mục tiêu của tổ chức",
+      "Xác lập mục tiêu của tổ chức"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 7,
+    "question": "Quyền chính thức và hợp pháp của người ra quyết định là …………",
+    "options": [
+      "Quyền hành",
+      "Trách nhiệm",
+      "Lãnh đạo",
+      "Ủy quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 8,
+    "question": ".............. là quá trình xây dựng cơ cấu của tổ chức.",
+    "options": [
+      "Tổ chức cơ cấu",
+      "Hình thành bộ phận",
+      "Quản lý nhân lực",
+      "Lãnh đạo"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 9,
+    "question": "Tập quyền là",
+    "options": [
+      "Quyền lực tập trung",
+      "Quyền lực tập thể",
+      "Quyền lực tập đoàn",
+      "Quyền lực tập sự"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 10,
+    "question": "Doanh nghiệp nên lựa chọn cơ cấu nào sau đây",
+    "options": [
+      "Tùy theo quy mô, ngành nghề, cơ cấu mỗi doanh nghiệp",
+      "Cơ cấu kiểu chức năng",
+      "Cơ cấu ma trận",
+      "Cơ cấu kiểu trực tuyến"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 11,
+    "question": "Quyền lực trong một tổ chức là…..trong hoạt động dành cho một người thông qua việc trao cho họ quyền ra các ….hay đưa ra các mệnh lệnh chỉ thị",
+    "options": [
+      "Mức độ độc lập/ quyết định",
+      "Mức độ độc lập/ biện pháp",
+      "Mức độ giải quyết/ biện pháp",
+      "Mức độ giải quyết/ quyết định"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 12,
+    "question": "….là hình thức sử dụng quyền lực mà người quản lý muốn phát huy tối đa sự nhiệt tình, chủ động sáng tạo của cấp dưới trong doanh nghiệp.",
+    "options": [
+      "Phân quyền",
+      "Lạm quyền",
+      "Tập quyền",
+      "Bá quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 13,
+    "question": "Trong việc xác định nhu cầu nhân sự của doanh nghiệp mình",
+    "options": [
+      "Nhà quản trị luôn chủ động, đôi khi bị động",
+      "Nhà quản trị luôn chủ động",
+      "Nhà quản trị nhân sự là người duy nhất phải xác định nhu cầu nhân sự của doanh nghiệp mình",
+      "Nhà quản trị có thể bị động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 14,
+    "question": "…........ thường được áp dụng đối với các doanh nghiệp có tính đặc thù cao, có nhiều loại sản phẩm giống nhau, mỗi sản phẩm có giá trị lớn và thực hiện ở những địa điểm khác nhau",
+    "options": [
+      "Cơ cấu kiểu dự án",
+      "Cơ cấu trực tuyến tham mưu",
+      "Cơ cấu kiểu ma trận",
+      "Cơ cấu trực tuyến - chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 15,
+    "question": "Trong cùng một điều kiện, tầm mức quản lý càng rộng, mô hình tổ chức càng",
+    "options": [
+      "Dân chủ",
+      "Có kết quả",
+      "Hiệu quả",
+      "Quan liêu"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 16,
+    "question": "Phát biểu sau đây về mô hình tổ chức là sai",
+    "options": [
+      "Một công ty có các mạng lưới đại lý ở các tỉnh, thành phố khắp nước thì ta gọi đó là tổ chức theo địa bàn hoạt động",
+      "Một công ty có Tổng Giám đốc công ty và 03 Giám đốc phụ trách bán hàng cho các đại lý, xuất khẩu hàng ra các nước, và bán hàng cho tiêu dùng lẻ trong nước, thì ta gọi đó là tổ chức theo khách hàng",
+      "Một công ty có Tổng Giám đốc Cty và các Giám đốc phụ trách riêng từng loại sản phẩm của công ty, ta gọi đó là tổ chức theo sản phẩm",
+      "Một công ty được sắp xếp gồm 4 phòng Tài vụ, Hành chính-nhân sự, Kế hoạch-kinh doanh; Kỹ thuật, ta gọi đó là tổ chức theo chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 17,
+    "question": "Phương án nào dưới đây không nằm trong các yêu cầu có tính nguyên tắc khi xây dựng cơ cấu tổ chức quản lý",
+    "options": [
+      "Tính lịch sử",
+      "Tính tối ưu của hệ thống",
+      "Tính kinh tế",
+      "Độ tin cậy trong hoạt động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 18,
+    "question": "Phương án nào dưới đây không nằm trong các yêu cầu có tính nguyên tắc khi xây dựng cơ cấu tổ chức quản lý",
+    "options": [
+      "Tính lịch sử",
+      "Tính tối ưu của hệ thống",
+      "Tính kinh tế",
+      "Độ tin cậy trong hoạt động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 19,
+    "question": "Ưu điểm tầm quản trị hẹp",
+    "options": [
+      "Giám sát và kiểm soát chặt chẽ",
+      "Nhà quản trị giỏi",
+      "Có thể tiết kiệm được chi phí quản trị",
+      "Giảm số cấp quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 20,
+    "question": "………….. là công cụ của nhà quản lý, gắn liền với một vị trí quản lý nhất định",
+    "options": [
+      "Quyền hạn",
+      "Quyền lực",
+      "Đạo đức xã hội",
+      "Trách nhiệm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 21,
+    "question": "…………… là quá trình xây dựng cơ cấu của tổ chức",
+    "options": [
+      "Tổ chức cơ cấu",
+      "Hình thành bộ phận",
+      "Quản lý nhân lực",
+      "Lãnh đạo"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 22,
+    "question": "Mức độ phân quyền càng lớn khi",
+    "options": [
+      "Phần lớn các quyết định được đề ra ở cấp cơ sở",
+      "Các cấp quản trị cao hơn được đề ra nhiều loại quyết định",
+      "Có nhiều cấp quản trị",
+      "Phần lớn các quyết định được đề ra ở cấp cao"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 23,
+    "question": "Nếu sử dụng phương pháp quản trị MBO, yếu tố nào sau đây làm tăng hiệu quả quản trị dựa trên sự khó khăn trong tương lai",
+    "options": [
+      "Mục tiêu thách thức, cụ thể",
+      "Lãnh đạo theo phong cách tự do",
+      "Mục tiêu đưa từ trên xuống",
+      "Kiểm soát chặt chẽ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 24,
+    "question": "Tầm mức quản trị là khái niệm",
+    "options": [
+      "Số lượng nhân viên báo cáo trực tiếp với nhà quản trị",
+      "Dùng để chỉ số lượng nhà quản trị trong một tổ chức",
+      "Giới hạn quyền lực của nhà quản trị",
+      "Dùng để chỉ số cấp quản trị trong tổ chức"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 25,
+    "question": "… .là kỹ năng giao tiếp hữu hiệu với nhân viên thuộc cấp nhằm tạo ra sự đồng thuận khi thực hiện mục tiêu đã đề ra thuộc về.",
+    "options": [
+      "Kỹ năng quan hệ",
+      "Kỹ năng hùng biện",
+      "Kỹ năng kỹ thuật chuyên môn",
+      "Kỹ năng tư duy"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 26,
+    "question": "Phát biểu nào sau đây không đúng",
+    "options": [
+      "Cơ cấu tổ chức chức năng là cơ cấu tổ chức tối ưu nhất đối với mọi loại hình tổ chức hiện nay",
+      "Cơ cấu tổ chức trực tuyến chức năng có đặc điểm quyền lực đi theo đường thẳng từ trên xuống",
+      "Cơ cấu tổ chức trực tuyến chức năng phát huy được sức mạnh và khả năng của đội ngũ cán bộ theo từng chức năng.",
+      "Cơ cấu tổ chức trực tuyến chức năng là cơ cấu tổ chức trong đó hình thành các bộ phận chuyên môn hóa được gọi là các phòng ban chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 27,
+    "question": "Mục đích của công tác tổ chức là",
+    "options": [
+      "Không có phương án nào đúng",
+      "Duy trì sự ổn định của tổ chức",
+      "Bổ nhiệm các vị trí quản lý cho tổ chức",
+      "Phân chia tiền lương công bằng cho người lao động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 28,
+    "question": "Tầm hạn quản trị là",
+    "options": [
+      "Số nhân viên cấp dưới mà nhà quản trị quản lý trực tiếp có hiệu quả.",
+      "Số đơn vị chịu sự kiểm soát của nhà quản trị",
+      "Bán kính vùng chịu sự kiểm soát của nhà quản trị",
+      "Các địa phương chịu sự kiểm soát của nhà quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 29,
+    "question": "………..là giao phó quyền hạn và trách nhiệm cho người khác để họ thay quyền thực hiện những công việc nhất định",
+    "options": [
+      "Ủy quyền",
+      "Dân chủ",
+      "Tập quyền",
+      "Phân quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 30,
+    "question": "Trong ba kỹ năng quản lý căn bản, kỹ năng tư duy chiếm 40% đối với quản trị viên cấp cao vì liên quan đến",
+    "options": [
+      "Nắm bắt sự thay đổi lớn của môi trường và đề ra các ứng phó hiệu quả",
+      "Tính chuyên môn được đào tạo và gắn liền với tiến trình sản xuất",
+      "Xây dựng bầu không khí hợp tác giữa các nhân viên thuộc cấp",
+      "Khả năng phối hợp với các đơn vị khác khi thực hiện kế hoạch định kỳ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 31,
+    "question": "Xác lập cơ cấu tổ chức phải căn cứ vào",
+    "options": [
+      "Quy mô doanh nghiệp, chiến lược, nguồn nhân lực và các nguồn lực khác",
+      "Chiến lược của doanh nghiệp",
+      "Năng lực nhà quản trị",
+      "Quy mô của doanh nghiệp"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 32,
+    "question": "……………. là một hệ thống chính thức về các mối quan hệ vừa độc lập vừa phụ thuộc thể hiện rõ những việc do ai làm.",
+    "options": [
+      "Cơ cấu tổ chức",
+      "Hệ thống công việc",
+      "Tầm hạn quản trị",
+      "Phân công lao động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 33,
+    "question": "…. có ưu điểm đạt được sự thống nhất trong mệnh lệnh nhưng tập trung gánh nặng vào quản lý cấp cao, đòi hỏi người quản lý cấp cao phải có hiểu biết sâu về nhiều lĩnh vực chuyên môn khác nhau",
+    "options": [
+      "Cơ cấu kiểu trực tuyến",
+      "Cơ cấu kiểu trực tiếp",
+      "Cơ cấu kiểu chức năng",
+      "Cơ cấu kiểu trực tuyến - chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 34,
+    "question": "Để cơ cấu tổ chức quản lý có thể hoạt động được trên thực tế thì cần tổ chức quản lý thông qua việc xây dựng ………trong doanh nghiệp.",
+    "options": [
+      "Cơ cấu quyền lực",
+      "Trung tâm điều hành",
+      "Hệ thống thông tin",
+      "Hệ thống báo cáo"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 35,
+    "question": "Chức danh Giám đốc trong một doanh nghiệp là quản trị viên cấp nào?",
+    "options": [
+      "Quản trị viên cấp cao",
+      "Quản trị viên cấp cơ sở`",
+      "Quản trị viên cấp trung",
+      "Chưa xác định được"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 36,
+    "question": "Vai trò của hoạch định không có",
+    "options": [
+      "Thực hiện biện pháp khắc phục sự sai lệch hướng đến việc hoàn thành mục tiêu đã định",
+      "Giúp nhà quản trị kiểm tra tình hình thực hiện mục tiêu dễ dàng",
+      "Tăng khả năng đạt được các kết quả mong muốn của tổ chức",
+      "Giúp tổ chức có thể phát triển tinh thần tập thể"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 37,
+    "question": "Nhà quản trị ra quyết định phát triển sản phẩm mới và lựa chọn cơ cấu tổ chức năng động trong điều kiện nào?",
+    "options": [
+      "Diễn biến môi trường quá nhiều biến động",
+      "Diễn biến môi trường rất ít biến động",
+      "Ban lãnh đạo muốn tập trung quyền lực",
+      "Đội ngũ nhân viên có tay nghề cao"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 38,
+    "question": "…………….là việc thiết kế quá trình quản lý bao gồm việc xác định mối quan hệ quyền hạn, trách nhiệm giữa các bộ phận và xây dựng nội quy, quy chế hợp tác nội bộ và giữa các bộ phận.",
+    "options": [
+      "Tổ chức cơ cấu",
+      "Tổ chức thực hiện",
+      "Tổ chức nhân sự",
+      "Tổ chức quá trình quản lý"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 39,
+    "question": "Trong ba kỹ năng quản lý cơ bản, kỹ năng kỹ thuật chiếm 40% đối với quản trị viên cấp cơ sở vì liên quan đến",
+    "options": [
+      "Tính chuyên môn được đào tạo và gắn liền với tiến trình sản xuất",
+      "Xây dựng bầu không khí hợp tác giữa các nhân viên thuộc cấp",
+      "Khả năng phối hợp với các đơn vị khác khi thực hiện kế hoạch định kỳ",
+      "Nắm bắt sự thay đổi lớn của môi trường và đề ra các ứng phó hiệu quả"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 40,
+    "question": "Mức độ tập trung quyền lực cao thường gặp trong kiểu cơ cấu tổ chức",
+    "options": [
+      "Theo trực tuyến chức năng",
+      "Theo địa lý",
+      "Theo sản phẩm",
+      "Theo ma trận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 41,
+    "question": "………….. là quyền tự chủ trong quá trình ra quyết định và quyền đòi hỏi sự tuân thủ quyết định gắn liền với một vị trí quản lý nhất định",
+    "options": [
+      "Quyền hạn",
+      "Trách nhiệm hoạt động",
+      "Thứ bậc",
+      "Trách nhiệm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 42,
+    "question": "…………… là quá trình xây dựng cơ cấu của tổ chức",
+    "options": [
+      "Tổ chức cơ cấu",
+      "Lãnh đạo",
+      "Quản lý nhân lực",
+      "Hình thành bộ phận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 43,
+    "question": "…………….là bộ khung chính tắc theo đó các phần việc được phân chia, tập hợp, và điều phối.",
+    "options": [
+      "Cơ cấu tổ chức",
+      "Rà soát môi trường",
+      "Sứ mệnh",
+      "Phân tích nguồn lực nội tại"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 44,
+    "question": "Thông tin nào không được cung cấp trong một cơ cấu tổ chức",
+    "options": [
+      "Tiền lương, chế độ đãi ngộ",
+      "Nhiệm vụ",
+      "Các cấp quản lý",
+      "Các tuyến quyền hạn"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 45,
+    "question": "Hình thái phân quyền ở mức độ cao là",
+    "options": [
+      "Ủy quyền",
+      "Trao quyền",
+      "Tập quyền",
+      "Lạm quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 46,
+    "question": "…...có bộ máy quản lý vẫn được thiết kế theo nguyên tắc trực tuyến, nhưng ở mỗi cấp quản lý người ta tổ chức các bộ phận tham mưu có nhiệm vụ giúp người quản lý đó trong quá trình chuẩn bị, ban hành, và thực hiện tất cả các quyết định thuộc chức năng chuyên môn",
+    "options": [
+      "Cơ cấu kiểu trực tuyến tham mưu",
+      "Cơ cấu kiểu trực tuyến-chức năng",
+      "Cơ cấu kiểu trực tuyến",
+      "Cơ cấu kiểu chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 47,
+    "question": "Cơ cấu có ưu điểm là chất lượng các loại quyết định có thể tăng lên do có sự chuyên môn hóa trong quản lý",
+    "options": [
+      "Cơ cấu kiểu chức năng",
+      "Cơ cấu kiểu trực tuyến",
+      "Cơ cấu kiểu trực tiếp",
+      "Cơ cấu kiểu trực tuyến tham mưu"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 48,
+    "question": "Trong quy trình thiết kế cơ cấu tổ chức, bước nào thực hiện trước bước xác định các hoạt động cần thiết.",
+    "options": [
+      "Xây dựng mục tiêu chiến lược",
+      "Thiết kế hệ thống thông tin quản lý",
+      "Xác định mối quan hệ giữa các bộ phận",
+      "Xác định các hoạt động cần thiết"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 49,
+    "question": "Nhược điểm lớn nhất của cơ cấu tổ chức ma trận chính là",
+    "options": [
+      "Một nhân viên phải chịu sự chi phối của hai người quản lý trực tiếp cùng lúc",
+      "Sử dụng nhân lực không hiệu quả.",
+      "Hình thức tổ chức kém linh hoạt",
+      "Tốn kém"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 50,
+    "question": "Nhà quản trị ra quyết định mang tính tập trung và lựa chọn cơ cấu tổ chức ổn định trong điều kiện nào?",
+    "options": [
+      "Diễn biến môi trường rất ít biến động",
+      "Diễn biến môi trường quá nhiều biến động",
+      "Đội ngũ nhân viên có tay nghề cao",
+      "Ban lãnh đạo muốn tập trung quyền lực"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 51,
+    "question": "Khi chúng ta phân loại các kế hoạch thành kế hoạch chiến lược và kế hoạch hành động, chúng ta đang mô tả chúng theo đặc điểm nào",
+    "options": [
+      "Bề rộng",
+      "Khung thời gian",
+      "Mức độ cụ thể",
+      "Tần suất sử dụng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 52,
+    "question": "…..trong đó bộ máy quản lý được sắp xếp theo các bộ phận chức năng. Các bộ phận này sẽ trực tiếp ra quyết định xuống các bộ phận trực thuộc trong phạm vị chuyên môn của mình.",
+    "options": [
+      "Cơ cấu tổ chức theo kiểu chức năng",
+      "Cơ cấu tổ chức theo kiểu dự án",
+      "Cơ cấu tổ chức theo kiểu trực tuyến",
+      "Cơ cấu tổ chức theo kiểu ma trận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 53,
+    "question": "Khi xem xét cơ cấu quyền lực trong quản lý doanh nghiệp, người ta nhận thấy quá trình quản lý doanh nghiệp tồn tại ………xu hướng.",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 54,
+    "question": "………..là giao phó quyền hạn và trách nhiệm cho người khác để họ thay quyền thực hiện những công việc nhất định",
+    "options": [
+      "Ủy quyền",
+      "Phân quyền",
+      "Dân chủ",
+      "Tập quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 55,
+    "question": "…………….. là cơ sở theo đó các phần việc được tập hợp lại với nhau nhằm thực hiện các mục tiêu của tổ chức",
+    "options": [
+      "Hình thành bộ phận",
+      "Quy chuẩn hóa",
+      "Tập trung hóa",
+      "Điều phối"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 56,
+    "question": "Mức độ tập trung quyền lực cao thường gặp trong kiểu cơ cấu tổ chức",
+    "options": [
+      "Theo trực tuyến chức năng",
+      "Theo ma trận",
+      "Theo địa lý",
+      "Theo sản phẩm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 57,
+    "question": "Tổ chức là một trong những chức năng chung của quản trị, liên quan đến các hoạt động",
+    "options": [
+      "Xác lập các mối quan hệ về chức năng, nhiệm vụ, trách nhiệm và quyền hạn giữa các bộ phận",
+      "Sa thải nhân viên cũ và tuyển dụng nhân viên mới một cách đều đặn",
+      "Định kỳ thay đổi vai trò của những người quản trị và những người thừa hành",
+      "Giải tán bộ máy tổ chức và thành lập nên các bộ phận mới trong tổ chức một cách định kỳ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 58,
+    "question": "Các yếu tố nào dưới đây không ảnh hưởng đến chất lượng của một bản kế hoạch?",
+    "options": [
+      "Trình độ của nhân viên.",
+      "Trình độ của người lập kế hoạch.",
+      "Phương pháp lập kế hoạch.",
+      "Chất lượng thông tin đầu vào."
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 59,
+    "question": "Các nguyên tắc cơ bản của phối hợp các bộ phận trong tổ chức",
+    "options": [
+      "Nguyên tắc mỗi nhân viên chỉ có 1 người ra mệnh lệnh, nguyên tắc định hướng, nguyên tắc tầm mức quản trị",
+      "Nguyên tắc tuân thủ, nguyên tắc mệnh lệnh",
+      "Nguyên tắc định hướng, nguyên tắc tầm mức quản trị, nguyên tắc tuân thủ",
+      "Nguyên tắc mỗi nhân viên có nhiều người ra mệnh lệnh, nguyên tắc định hướng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 60,
+    "question": "Trong cùng một điều kiện, tầm mức quản lý càng rộng, mô hình tổ chức càng",
+    "options": [
+      "Dân chủ",
+      "Có kết quả",
+      "Hiệu quả",
+      "Quan liêu"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 61,
+    "question": "…..trong đó bộ máy quản lý được xây dựng sao cho các tuyến quyền lực trong doanh nghiệp là các đường thẳng; mỗi cấp dưới chỉ chịu sự quản lý trực tiếp và nhận mệnh lệnh từ một cấp trên",
+    "options": [
+      "Cơ cấu tổ chức theo kiểu trực tuyến",
+      "Cơ cấu tổ chức theo kiểu chức năng",
+      "Cơ cấu tổ chức theo kiểu dự án",
+      "Cơ cấu tổ chức theo kiểu ma trận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 62,
+    "question": "….... thể hiện trình độ quản lý cao và phù hợp với mô hình tập đoàn, tổng công ty, công ty đa quốc gia",
+    "options": [
+      "Cơ cấu kiểu ma trận",
+      "Cơ cấu kiểu chức năng",
+      "Cơ cấu kiểu trực tuyến - chức năng",
+      "Cơ cấu kiểu dự án"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 63,
+    "question": "…………. là nghĩa vụ phải thực hiện các công việc được giao",
+    "options": [
+      "Trách nhiệm",
+      "Quy chuẩn hóa",
+      "Quyền hạn",
+      "Chuỗi mệnh lệnh"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 64,
+    "question": "Sau khi tốt nghiệp đại học, An đã đi làm được 3 năm với vị trí là kĩ sư chế tạo tại một Nhà máy sản xuất thép. An vừa được được Ban giám đốc bổ nhiệm vị trí trưởng bộ phận chế tạo. Theo anh/chị, đối với An, kĩ năng quản trị nào là quan trọng nhất",
+    "options": [
+      "Kỹ năng kĩ thuật",
+      "Kỹ năng tư duy",
+      "Kỹ năng quan hệ",
+      "Kỹ năng thuyết trình"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 65,
+    "question": "Phát biểu nào sau đây không đúng",
+    "options": [
+      "Cơ cấu tổ chức chức năng là cơ cấu tổ chức tối ưu nhất đối với mọi loại hình tổ chức hiện nay",
+      "Cơ cấu tổ chức trực tuyến chức năng là cơ cấu tổ chức trong đó hình thành các bộ phận chuyên môn hóa được gọi là các phòng ban chứcnăng",
+      "Cơ cấu tổ chức trực tuyến chức năng phát huy được sức mạnh và khả năng của đội ngũ cán bộ theo từng chức năng.",
+      "Cơ cấu tổ chức trực tuyến chức năng có đặc điểm quyền lực đi theo đường thẳng từ trên xuống"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 66,
+    "question": "Để cơ cấu tổ chức quản lý có thể hoạt động được trên thực tế thì cần tổ chức quản lý thông qua việc xây dựng ………trong doanh nghiệp.",
+    "options": [
+      "Cơ cấu quyền lực",
+      "Trung tâm điều hành",
+      "Hệ thống thông tin",
+      "Hệ thống báo cáo"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 67,
+    "question": "…..... xuất phát từ trong quân đội và ít được áp dụng trong quản lý kinh tế",
+    "options": [
+      "Cơ cấu kiểu trực tuyến",
+      "Cơ cấu kiểu chức năng",
+      "Cơ cấu kiểu trực tuyến - tham mưu",
+      "Cơ cấu kiểu trực tuyến - chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 68,
+    "question": "Khi công ty hoạt động trong môi trường toàn cầu thì hình thức chuyên môn hóa nào sau đây là phù hợp nhất?",
+    "options": [
+      "Chuyên môn hóa theo địa lý",
+      "Chuyên môn hóa theo sản phẩm",
+      "Chuyên môn hóa theo chức năng",
+      "Chuyên môn hóa theo khách hàng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 69,
+    "question": "…...là việc xây dựng cấu trúc hoặc cơ cấu bộ máy quản lý, nó bao hàm việc người quản lý phải phân chia doanh nghiệp thành các bộ phận khác nhau và xác định nhiệm vụ cho từng bộ phận",
+    "options": [
+      "Tổ chức cơ cấu",
+      "Tổ chức nhân sự",
+      "Không có phương án nào đúng",
+      "Tổ chức quá trình quản lý"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 70,
+    "question": "Phân quyền là",
+    "options": [
+      "Phân chia quyền lực",
+      "Cả 2 phương án trên đều sai",
+      "Phân tích quyền lực",
+      "Cả 2 phương án trên đều đúng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 71,
+    "question": "Ủy quyền theo nguyên tắc bậc thang có nghĩa là",
+    "options": [
+      "Ủy quyền càng xuống cấp quản lý dưới thì càng chi tiết",
+      "Ủy quyền càng xuống cấp quản lý dưới thì càng thuận tiện",
+      "Ủy quyền càng xuống cấp quản lý thấp thì càng đơn giản",
+      "Ủy quyền càng xuống cấp quản lý dưới thì càng nhanh"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 72,
+    "question": "Xu hướng quyền lực nào được sử dụng phổ biến hiện nay trong các cơ cấu tổ chức của một tổ chức.",
+    "options": [
+      "Phân quyền",
+      "Bậc thang",
+      "Tập quyền",
+      "Chuyên quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 73,
+    "question": "Một tổ chức với đặc điểm là phạm vi hoạt động toàn cầu hay quốc tế thì cơ cấu tổ chức hợp lý là",
+    "options": [
+      "Cơ cấu tổ chức theo khu vực địa lý",
+      "Cơ cấu tổ chức theo sản phẩm",
+      "Cơ cấu chức năng",
+      "Cơ cấu trực tuyến"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 74,
+    "question": "Phát biểu nào sau đây là chính xác khi nói về các kỹ năng trong một tổ chức",
+    "options": [
+      "Ông Trưởng Phòng Hành chính cần nhận ra những điểm chưa chuẩn xác trong lối soạn thảo văn bản của nhân viên soạn thảo văn thư",
+      "Ông Giám đốc bệnh viện cần phải giỏi về chuyên môn hơn ông bác sĩ trưởng khoa thần kinh thì mới chỉ huy được khoa này",
+      "Ông giám đốc tài chính không cần biết về nghiệp vụ kế toán vì đã có nhân viên dưới quyền lo về việc sổ sách kế toán",
+      "Ông Trưởng Phòng kinh doanh cần có kỹ năng giao tế nhân sự tốt hơn ông Trưởng phòng Kỹ thuật vì phải tiếp xúc với khách hàng mỗi ngày"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 75,
+    "question": "Sau khi tốt nghiệp đại học, An đã đi làm được 3 năm với vị trí là kĩ sư chế tạo tại một Nhà máy sản xuất thép. An vừa được được Ban giám đốc bổ nhiệm vị trí trưởng bộ phận chế tạo. Theo anh/chị, đối với An, kĩ năng quản trị nào là quan trọng nhất",
+    "options": [
+      "Kỹ năng kĩ thuật",
+      "Kỹ năng thuyết trình",
+      "Kỹ năng quan hệ",
+      "Kỹ năng tư duy"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 76,
+    "question": "Những người có quyền hành và trách nhiệm phải báo cáo và giải trình các kết quả công việc cho những người bên trên họ trong chuỗi mệnh lệnh. Điều này được gọi là ………..",
+    "options": [
+      "Trách nhiệm giải trình",
+      "Quyền tham mưu",
+      "Tuyến quyền hành",
+      "Ủy quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 77,
+    "question": "Hùng làm việc tại công ty A & B. Ông có hai cấp trên trực tiếp, một nhà quản trị chức năng và một nhà quản trị một đơn vị độc lập. A & B tổ chức theo một cấu trúc……….",
+    "options": [
+      "Ma trận",
+      "Địa lý",
+      "Chức năng",
+      "Đơn vị độc lập"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 78,
+    "question": "Phân loại theo mức độ hoạt động, người ta chia ra thành",
+    "options": [
+      "Hoạch định chiến lược và hoạc định tác nghiệp",
+      "Hoạch định vi mô và hoạch định vĩ mô",
+      "Hoạch định tài chính, hoạch định nhân sự, hoạch định vật tư, hoạch định sản xuất, hoạch định ti",
+      "Hoạch định toàn diện và hoạch định từng phần"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 79,
+    "question": "Mục đích của …....là lập ra một hệ thống chính thức gồm có những vai trò và nhiệm vụ mà mỗi con người phải thực hiện sao cho họ có thể cộng tác một cách tốt nhất với nhau trong quá trình thực hiện các mục tiêu của doanh nghiệp",
+    "options": [
+      "Chức năng Tổ chức",
+      "Chức năng Lãnh đạo",
+      "Chức năng Lập kế hoạch",
+      "Chức năng Kiểm tra"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 80,
+    "question": "Xây dựng cơ cấu của tổ chức là",
+    "options": [
+      "Hình thành cơ cấu tổ chức, xác lập mối quan hệ hàng ngang và hàng dọc giữa các đơn vị",
+      "Sự hình thành sơ đồ tổ chức",
+      "Xác lập mối quan hệ hàng dọc giữa các đơn vị",
+      "Xác lập mối quan hệ hàng ngang giữa các đơn vị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 81,
+    "question": "Phát biểu nào sau đây không đúng trong một tổ chức",
+    "options": [
+      "Các nhà quản trị cấp trung cần có kỹ năng quan hệ cao hơn các nhà quản trị cấp cao và cấp cơ sở",
+      "Cấp bậc quản trị càng cao thì kỹ năng tư duy càng cần phải cao",
+      "Cấp bậc quản trị càng cao thì kỹ năng kỹ thuật càng giảm dần tính quan trọng",
+      "Các nhà quản trị cấp cơ sở cần thiết phải có kỹ năng kỹ thuật, chuyên môn cao hơn các nhà quản trị cấp cao và cấp trung"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 82,
+    "question": "Các trách nhiệm thuộc về bán hàng được chia thành các khu vực Tây Nam, miền Nam, miền Bắc và miền Tây có thể là ví dụ minh họa cho hình thức phân chia bộ phận …………..",
+    "options": [
+      "Theo địa lý",
+      "Theo sản phẩm",
+      "Theo quá trình",
+      "Theo khách hàng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 83,
+    "question": "Phân quyền là",
+    "options": [
+      "Phân chia quyền lực",
+      "Cả 2 phương án trên đều sai",
+      "Phân tích quyền lực",
+      "Cả 2 phương án trên đều đúng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 84,
+    "question": "…………quy định mỗi nhân viên được bố trí để chỉ có một người giám sát.",
+    "options": [
+      "Tính duy nhất/thống nhất mệnh lệnh",
+      "Chuyên môn hóa công việc",
+      "Phân công lao động",
+      "Tầm hạn quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 85,
+    "question": "..... là việc tuyển dụng, lựa chọn, bổ nhiệm, và duy trì các chức vụ bổ nhiệm trong doanh nghiệp",
+    "options": [
+      "Tổ chức nhân sự",
+      "Không có phương án nào đúng",
+      "Tổ chức cơ cấu",
+      "Tổ chức quá trình quản lý"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 86,
+    "question": "Xu hướng quyền lực ….....có ý nghĩa hơn trong quá trình quản lý doanh nghiệp.",
+    "options": [
+      "Phân quyền",
+      "Lạm quyền",
+      "Bá quyền",
+      "Tập quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 87,
+    "question": "Trong các bước hoạch định chiến lược không có",
+    "options": [
+      "Tìm kiếm người thực hiện chiến lược",
+      "Kiểm tra đánh giá kết quả",
+      "Phân tích cơ hội và đe dọa của thị trường",
+      "Xác định sứ mạng của tổ chức"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 88,
+    "question": "Mục đích của chức năng …..là xây dựng cơ cấu của một hệ thống và trên cơ sở đó để xác định các mối quan hệ qua lại và tác động lẫn nhau giữa các bộ phận trong hệ thống để chúng hoạt động một cách tốt nhất",
+    "options": [
+      "Tổ chức",
+      "Kiểm tra",
+      "Lãnh đạo",
+      "Lập kế hoạch"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 89,
+    "question": "………….. là công cụ của nhà quản lý, gắn liền với một vị trí quản lý nhất định",
+    "options": [
+      "Quyền hạn",
+      "Đạo đức xã hội",
+      "Trách nhiệm",
+      "Quyền lực"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 90,
+    "question": "Cấp dưới chỉ có một cấp trên duy nhất là nội dung của nguyên tắc quản lý nào dưới đây",
+    "options": [
+      "Thống nhất chỉ huy",
+      "Quyền hạn theo cấp bậc",
+      "Tầm hạn quản trị",
+      "Chuỗi mệnh lệnh"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 91,
+    "question": "Xác lập cơ cấu tổ chức phải căn cứ vào",
+    "options": [
+      "Quy mô doanh nghiệp, chiến lược, nguồn nhân lực và các nguồn lực khác",
+      "Chiến lược của doanh nghiệp",
+      "Quy mô của doanh nghiệp",
+      "Năng lực nhà quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 92,
+    "question": "Trong quy trình thiết kế cơ cấu tổ chức, bước nào thực hiện trước bước xác định các hoạt động cần thiết.",
+    "options": [
+      "Xây dựng mục tiêu chiến lược",
+      "Xác định mối quan hệ giữa các bộ phận",
+      "Thiết kế hệ thống thông tin quản lý",
+      "Xác định các hoạt động cần thiết"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 93,
+    "question": "Xu thế quản lý trên thế giới hiện nay là",
+    "options": [
+      "Tăng tầm hạn quản trị, giảm số cấp quản trị",
+      "Giảm tầm hạn quản trị, giảm số cấp quản trị",
+      "Tăng tầm hạn quản trị, tăng số cấp quản trị",
+      "Giảm tầm hạn quản trị, tăng số cấp quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 94,
+    "question": "………….. là quyền tự chủ trong quá trình ra quyết định và quyền đòi hỏi sự tuân thủ quyết định gắn liền với một vị trí quản lý nhất định",
+    "options": [
+      "Quyền hạn",
+      "Trách nhiệm hoạt động",
+      "Thứ bậc",
+      "Trách nhiệm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 95,
+    "question": "Cấp dưới chỉ có một cấp trên duy nhất là nội dung của nguyên tắc quản lý nào dưới đây",
+    "options": [
+      "Thống nhất chỉ huy",
+      "Chuỗi mệnh lệnh",
+      "Tầm hạn quản trị",
+      "Quyền hạn theo cấp bậc"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 96,
+    "question": "…………quy định mỗi nhân viên được bố trí để chỉ có một người giám sát.",
+    "options": [
+      "Tính duy nhất/thống nhất mệnh lệnh",
+      "Chuyên môn hóa công việc",
+      "Phân công lao động",
+      "Tầm hạn quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 97,
+    "question": "Ủy quyền theo nguyên tắc bậc thang có nghĩa là",
+    "options": [
+      "Ủy quyền càng xuống cấp quản lý dưới thì càng chi tiết",
+      "Ủy quyền càng xuống cấp quản lý thấp thì càng đơn giản",
+      "Ủy quyền càng xuống cấp quản lý dưới thì càng thuận tiện",
+      "Ủy quyền càng xuống cấp quản lý dưới thì càng nhanh"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 98,
+    "question": "Nhận xét nào sau đây đưa ra sự so sánh từ thực tế về các doanh nghiệp có lập kế hoạch rõ ràng và những doanh nghiệp không lập kế hoạch rõ ràng",
+    "options": [
+      "Doanh nghiệp lập kế hoạch rõ ràng, nói chung, sẽ đạt được kết quả tốt hơn các doanh nghiệp không lập kế hoạch rõ ràng",
+      "Doanh nghiệp không lập kế hoạch rõ ràng luôn luôn đạt được kết quả tốt hơn các doanh nghiệp có lập kế hoạch rõ ràng",
+      "Doanh nghiệp có lập kế hoạch rõ ràng luôn luôn đạt được kết quả tốt hơn các doanh nghiệp không lập kế hoạch rõ ràng",
+      "Doanh nghiệp không lập kế hoạch rõ ràng, nói chung, sẽ đạt được kết quả tốt hơn doanh nghiệp có lập kế hoạch rõ ràng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 99,
+    "question": "Nhóm bộ phận chế tạo máy tập thể thao vào một khu vực, may quần áo nam giới vào một bộ phận, và sản xuất mỹ phẩm vào một bộ phận khác là ví dụ minh họa cho hình thức hình thành bộ phận nào",
+    "options": [
+      "Theo sản phẩm.",
+      "Theo địa lý.",
+      "Theo khách hàng.",
+      "Theo quá trình."
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 100,
+    "question": "… ..là hình thức sử dụng quyền lực mà người quản lý cấp cao muốn doanh nghiệp đi theo một đường lối thống nhất nào đó, tránh các suy nghĩ và quyết định phân tán, cục bộ trong doanh nghiệp.",
+    "options": [
+      "Tập quyền",
+      "Ủy quyền",
+      "Phân quyền",
+      "Trao quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 101,
+    "question": "…………… .là bộ khung chính tắc theo đó các phần việc được phân chia, tập hợp, và điều phối.",
+    "options": [
+      "Cơ cấu tổ chức",
+      "Phân tích nguồn lực nội tại",
+      "Rà soát môi trường",
+      "Sứ mệnh"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 102,
+    "question": "Nội dung nào sau đây không phải là một trong 4 nội dung cơ bản của quy trình thiết kế tổ chức",
+    "options": [
+      "Thiết kế bộ máy hành chính",
+      "Chuyên môn hóa công việc",
+      "Hình thành bộ phận",
+      "Chuỗi mệnh lệnh"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 103,
+    "question": "… .. được áp dụng phổ biến trong các doanh nghiệp Việt Nam hiện nay",
+    "options": [
+      "Cơ cấu kiểu trực tuyến - chức năng",
+      "Cơ cấu kiểu trực tuyến",
+      "Cơ cấu kiểu trực tuyến tham mưu",
+      "Cơ cấu kiểu ma trận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 104,
+    "question": "Theo ý nghĩa hành động, tổ chức được hiểu là",
+    "options": [
+      "Một sự sắp xếp có chủ đích các thành viên nhằm cùng đạt được những mục đích cụ thể",
+      "Một tập hợp các cá nhân cùng làm việc trong một công ty",
+      "Một địa điểm cụ thể nơi mọi thành viên làm việc",
+      "Một nhóm các các nhân tập trung vào lợi nhuận mang lại cho các cổ đông của họ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 105,
+    "question": "…………… .. là cơ sở theo đó các phần việc được tập hợp lại với nhau nhằm thực hiện các mục tiêu của tổ chức",
+    "options": [
+      "Hình thành bộ phận",
+      "Quy chuẩn hóa",
+      "Tập trung hóa",
+      "Điều phối"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 106,
+    "question": "Chức năng ….là việc triển khai nguồn lực để đạt được mục tiêu của tổ chức",
+    "options": [
+      "Tổ chức",
+      "Lập kế hoạch",
+      "Kiểm tra",
+      "Lãnh đạo"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 107,
+    "question": "Công ty và các doanh nghiệp nên nên lựa chọn cơ cấu tổ chức như thế nào",
+    "options": [
+      "Cơ cấu tổ chức phù hợp với thực tế của doanh nghiệp",
+      "Cơ cấu tổ chức theo chức năng",
+      "Cơ cấu tổ chức trực tuyến tham mưu",
+      "Cơ cấu tổ chức theo trực tuyến"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 108,
+    "question": "Các loại hình cơ cấu tổ chức có thể bao gồm các loại hình",
+    "options": [
+      "Cơ cấu trực tuyến chức năng, cơ cấu sản phẩm, cơ cấu ma trận và cơ cấu địa lý",
+      "Cơ cấu trực tuyến chức năng và cơ cấu địa lý",
+      "Cơ cấu trực tuyến chức năng và cơ cấu ma trận",
+      "Cơ cấu trực tuyến chức năng và cơ cấu sản phẩm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 109,
+    "question": "………… . là nghĩa vụ phải thực hiện các công việc được giao",
+    "options": [
+      "Trách nhiệm",
+      "Chuỗi mệnh lệnh",
+      "Quyền hạn",
+      "Quy chuẩn hóa"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 110,
+    "question": "Cơ cấu tổ chức theo kiểu ma trận",
+    "options": [
+      "Áp dụng cho các tập đoàn lớn, các công ty đa quốc gia",
+      "Áp dụng cho các công ty vừa và lớn",
+      "Áp dụng cho các doanh nghiệp có quy mô nhỏ, các hợp tác xã",
+      "Áp dụng cho doanh nghiệp quy mô vừa"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 111,
+    "question": "Dễ xảy ra tranh chấp ảnh hưởng giữa nhà quản lý cấp cao nhất và trưởng các dự án, đơn vị kinh doanh; Đòi hỏi nhà quản lý cấp cao cần phải tạo ra ảnh hưởng lớn là những nhược điểm của mô hình cơ cấu tổ chức nào",
+    "options": [
+      "Cơ cấu ma trận",
+      "Cơ cấu theo sản phẩm",
+      "Cơ cấu theo địa lý",
+      "Cơ cấu trực tuyến chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 112,
+    "question": "Phát biểu nào sau đây không chính xác khi nói về kỹ năng của người quản trị",
+    "options": [
+      "Đã là người quản trị, ở bất kì vị trí nào, loại hình tổ chức hay doanh nghiệp nào, thì tất yếu phải có cả ba kỹ năng kỹ thuật, nhân sự và tư duy với mức độ quan trọng như nhau.",
+      "Kỹ năng kỹ thuật là những khả năng cần thiết để thực hiện một công việc cụ thể; nói cách khác, là trình độ chuyên môn nghiệp vụ của nhà quản trị.",
+      "Kỹ năng nhân sự là khả năng cùng làm việc, động viên, điều khiển con người và tập thể trong tập thể, dù đó là thuộc cấp, đồng nghiệp ngang hàng nhau, hay cấp trên.",
+      "Kỹ năng tư duy là khả năng hiểu rõ mức độ phức tạp của môi trường, và biết cách giảm thiểu sự phức tạp đó xuống một mức độ có thể đối phó được."
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 113,
+    "question": "Tổ chức nhân sự bao gồm các nội dung",
+    "options": [
+      "Tuyển chọn, sử dụng, đào tạo, đãi ngộ",
+      "Sử dụng, đào tạo, đãi ngộ",
+      "Đào tạo, đề bạt",
+      "Tuyển chọn, đào tạo"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 114,
+    "question": "Có phải kiểu cơ cấu tổ chức hỗn hợp (Trực tuyến – Chức năng) là hợp lý nhất cho mọi tổ chức",
+    "options": [
+      "Sai, vì có thể hợp với tổ chức này, và không phù hợp với tổ chức khác",
+      "Sai",
+      "Hợp lý với các doanh nghiệp dịch vụ",
+      "Đúng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 115,
+    "question": "Loại kế hoạch nào có xu hướng diễn ra trong một khoảng thời gian ngắn như tháng, tuần và ngày?",
+    "options": [
+      "Chiến thuật",
+      "Định hướng",
+      "Dài hạn",
+      "Chiến lược"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 116,
+    "question": "Văn hóa tổ chức là",
+    "options": [
+      "Một hệ thống các quy phạm và niềm tin được chia sẻ trong một tổ chức",
+      "Một nhân tố quan trọng của môi trường vĩ mô",
+      "Nhà quản lý cấp cao tập trung / thâu tóm việc ra quyết định",
+      "Hệ thống do ban giám đốc quyết định"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 117,
+    "question": "Các nội dung của chức năng Tổ chức bao gồm",
+    "options": [
+      "Tổ chức cơ cấu, tổ chức quá trình, tổ chức nhân sự",
+      "Tổ chức công nghệ, tổ chức đấu thầu, tổ chức sản xuất",
+      "Tổ chức sản xuất, tổ chức lao động, tổ chức tài chính",
+      "Tổ chức nhân sự, tổ chức cơ cấu, tổ chức tài chính"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 118,
+    "question": "Kiểu hình thành bộ phận nào được áp dụng trong các tổ chức kinh doanh dịch vụ khi các dịch vụ công cộng được phân chia thành các hoạt động cho các công ty, trẻ em, và người tàn tật",
+    "options": [
+      "Khách hàng",
+      "Sản phẩm",
+      "Địa lý",
+      "Quá trình"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 119,
+    "question": "Tầm mức quản trị rộng hay hẹp phụ thuộc",
+    "options": [
+      "Trình độ nhà quản trị",
+      "Quy mô và cơ cấu tổ chức",
+      "Cơ cấu tổ chức",
+      "Quy mô doanh nghiệp"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 120,
+    "question": "Kết quả của phân quyền là",
+    "options": [
+      "Cấp dưới chủ động hơn trong công việc",
+      "Cấp trên lạm quyền cấp dưới",
+      "Cấp dưới nhận thức được mệnh lệnh",
+      "Cấp dưới thực hiện công việc như chỉ dẫn"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 121,
+    "question": "Nhà quản trị ra quyết định phát triển sản phẩm mới và lựa chọn cơ cấu tổ chức năng động trong điều kiện nào?",
+    "options": [
+      "Diễn biến môi trường quá nhiều biến động",
+      "Diễn biến môi trường rất ít biến động",
+      "Ban lãnh đạo muốn tập trung quyền lực",
+      "Đội ngũ nhân viên có tay nghề cao"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 122,
+    "question": "Quang muốn chuyển quyền hành và trách nhiệm của mình cho cấp dưới. Quá trình này được gọi là",
+    "options": [
+      "Ủy quyền",
+      "Chuyên môn hóa bộ phận",
+      "Trách nhiệm giải trình",
+      "Phối hợp"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 123,
+    "question": "Các loại hình cơ cấu tổ chức có thể bao gồm các loại hình",
+    "options": [
+      "Cơ cấu trực tuyến chức năng, cơ cấu sản phẩm, cơ cấu ma trận và cơ cấu địa lý",
+      "Cơ cấu trực tuyến chức năng và cơ cấu địa lý",
+      "Cơ cấu trực tuyến chức năng và cơ cấu ma trận",
+      "Cơ cấu trực tuyến chức năng và cơ cấu sản phẩm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 124,
+    "question": "Những người có quyền hành và trách nhiệm phải báo cáo và giải trình các kết quả công việc cho những người bên trên họ trong chuỗi mệnh lệnh. Điều này được gọi là ………..",
+    "options": [
+      "Trách nhiệm giải trình",
+      "Quyền tham mưu",
+      "Tuyến quyền hành",
+      "Ủy quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 125,
+    "question": "Phân quyền là",
+    "options": [
+      "Phân chia quyền lực",
+      "Cả 2 phương án trên đều đúng",
+      "Cả 2 phương án trên đều sai",
+      "Phân tích quyền lực"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 126,
+    "question": "Trong ba kỹ năng quản lý căn bản, kỹ năng tư duy chiếm 40% đối với quản trị viên cấp cao vì liên quan đến",
+    "options": [
+      "Nắm bắt sự thay đổi lớn của môi trường và đề ra các ứng phó hiệu quả",
+      "Xây dựng bầu không khí hợp tác giữa các nhân viên thuộc cấp",
+      "Tính chuyên môn được đào tạo và gắn liền với tiến trình sản xuất",
+      "Khả năng phối hợp với các đơn vị khác khi thực hiện kế hoạch định kỳ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 127,
+    "question": "Anh A không có chuyên môn về Tài chính - Kế toán nhưng được Giám đốc ủy quyền ra các quyết định liên quan đến việc quản lý công quỹ của cơ quan. Việc ủy quyền này vi phạm nguyên tắc",
+    "options": [
+      "Ủy quyền theo chức năng",
+      "Về tính tuyệt đối trong trách nhiệm",
+      "Giao quyền theo kết quả mong muốn",
+      "Ủy quyền theo nguyên tắc bậc thang"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 128,
+    "question": "Nội dung nào sau đây không phải là một trong 4 nội dung cơ bản của quy trình thiết kế tổ chức",
+    "options": [
+      "Thiết kế bộ máy hành chính",
+      "Chuỗi mệnh lệnh",
+      "Hình thành bộ phận",
+      "Chuyên môn hóa công việc"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 129,
+    "question": "……… ..là giao phó quyền hạn và trách nhiệm cho người khác để họ thay quyền thực hiện những công việc nhất định",
+    "options": [
+      "Ủy quyền",
+      "Dân chủ",
+      "Phân quyền",
+      "Tập quyền"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 130,
+    "question": "………… . là nghĩa vụ phải thực hiện các công việc được giao",
+    "options": [
+      "Trách nhiệm",
+      "Quyền hạn",
+      "Chuỗi mệnh lệnh",
+      "Quy chuẩn hóa"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 131,
+    "question": "....... là việc thiết kế quá trình quản lý, nó giúp cho cơ cấu quản lý đã được xây dựng có thể vận hành được trong thực tế thông qua việc xây dựng các nội quy, quy chế trong hợp tác nội bộ cũng như mối liên hệ giữa các bộ phận trong quá trình thực hiện các kế hoạch của doanh nghiệp",
+    "options": [
+      "Tổ chức quá trình quản lý",
+      "Tổ chức cơ cấu",
+      "Tổ chức nhân sự",
+      "Không có phương án nào đúng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 132,
+    "question": "…………… . là một hệ thống chính thức về các mối quan hệ vừa độc lập vừa phụ thuộc thể hiện rõ những việc do ai làm.",
+    "options": [
+      "Cơ cấu tổ chức",
+      "Phân công lao động",
+      "Tầm hạn quản trị",
+      "Hệ thống công việc"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 133,
+    "question": "Tầm mức quản trị là khái niệm",
+    "options": [
+      "Số lượng nhân viên báo cáo trực tiếp với nhà quản trị",
+      "Dùng để chỉ số lượng nhà quản trị trong một tổ chức",
+      "Giới hạn quyền lực của nhà quản trị",
+      "Dùng để chỉ số cấp quản trị trong tổ chức"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 134,
+    "question": "………… .. là công cụ của nhà quản lý, gắn liền với một vị trí quản lý nhất định",
+    "options": [
+      "Quyền hạn",
+      "Trách nhiệm",
+      "Đạo đức xã hội",
+      "Quyền lực"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 135,
+    "question": "Ủy quyền đảm bảo nguyên tắc về tính tuyệt đối trong trách nhiệm",
+    "options": [
+      "Cấp dưới dám ra quyết định và chịu trách nhiệm chứ không đùn đẩy lại nhiệm vụ cho cấp trên",
+      "Cấp trên chịu trách nhiệm và ra quyết định hết",
+      "Cấp dưới tuyệt đối tuân thủ và không ra quyết định",
+      "Cấp dưới chịu trách nhiệm hoàn toàn, cấp trên không liên quan"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 136,
+    "question": "Một cơ cấu tổ chức có thể cung cấp thông tin",
+    "options": [
+      "Tất cả các thông tin trên",
+      "Các bộ phận",
+      "Các cấp quản lý",
+      "Nhiệm vụ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 137,
+    "question": "Tầm hạn quản trị là chỉ số lượng nhân viên cấp dưới mà nhà quản trị có khả năng điều hành hữu hiệu nhất. Mỗi tầm hạn có thể được lựa chọn là rộng hoặc hẹp. Nó sẽ được hiểu đúng nhất là",
+    "options": [
+      "Tầm hạn quản trị rộng thì thích hợp khi các nhân viên của nhà quản trị thực hiện các nhiệm vụ tương tự nhau",
+      "Tầm hạn quản trị rộng có xu hướng tạo một cấu trúc tổ chức có nhiều thang bậc",
+      "Tầm hạn quản trị hẹp thích hợp khi các nhân viên thực hiện nhiệm vụ đơn giản và lặp lại",
+      "Tầm hạn quản trị hẹp có xu hướng tạo một cấu trúc tổ chức phẳng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 138,
+    "question": "… thể hiện trình độ quản lý cao và phù hợp với mô hình tập đoàn, tổng công ty, công ty đa quốc gia",
+    "options": [
+      "Cơ cấu kiểu ma trận",
+      "Cơ cấu kiểu dự án",
+      "Cơ cấu kiểu trực tuyến - chức năng",
+      "Cơ cấu kiểu chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 139,
+    "question": "Ủy quyền có vai trò",
+    "options": [
+      "Tất cả các phương án trên",
+      "Làm cho việc ra quyết định quản lý nhanh hơn",
+      "Giảm bớt gánh nặng cho người quản lý cấp cao",
+      "Phát huy tiềm năng của cán bộ quản lý cấp dưới"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 140,
+    "question": "Gần đây, ông Hùng đang xem xét sơ đồ cấu trúc tổ chức của công ty mình để khám phá những người nào báo cáo cho người nào. Ông Hùng đang nghiên cứu điều gì về tổ chức của mình.",
+    "options": [
+      "Chuỗi mệnh lệnh",
+      "Mức độ tập trung quyền hành",
+      "Mức độ chính thức hóa",
+      "Số lượng khác biệt hóa"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 141,
+    "question": "Mức độ phân quyền càng lớn khi",
+    "options": [
+      "Phần lớn các quyết định được đề ra ở cấp cơ sở",
+      "Các cấp quản trị cao hơn được đề ra nhiều loại quyết định",
+      "Phần lớn các quyết định được đề ra ở cấp cao",
+      "Có nhiều cấp quản trị"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 142,
+    "question": "Xác lập cơ cấu tổ chức phải căn cứ vào ?",
+    "options": [
+      "Quy mô doanh nghiệp, chiến lược, nguồn nhân lực và các nguồn lực khác",
+      "Chiến lược của doanh nghiệp",
+      "Năng lực nhà quản trị",
+      "Quy mô của doanh nghiệp"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 143,
+    "question": "Với cùng số lượng nhân viên thì",
+    "options": [
+      "Khi tầm hạn quản trị giảm, số cấp quản trị tăng",
+      "Không câu nào đúng",
+      "Khi tầm hạn quản trị tăng, công việc sẽ tăng",
+      "Khi tầm hạn quản trị giảm, số cấp quản trị giảm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 144,
+    "question": "Đặc điểm của tổ chức",
+    "options": [
+      "Có sự nỗ lực của tất cả các thành viên và có sự phân công lao động, thứ bậc quyền lực",
+      "Có sự nỗ lực của tất cả các thành viên",
+      "Có sự phân công lao động, có hệ thống thứ bậc quyền lực",
+      "Hoạt động vì mục tiêu lợi nhuận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 145,
+    "question": "Công ty phần mềm kế toán MISA mở thêm 01 chi nhánh tại thành phố HCM được gọi là chiến lược gì?",
+    "options": [
+      "Tăng trưởng tập trung",
+      "Đa dạng hóa tập trung",
+      "Đa dạng hóa tổ hợp",
+      "Hội nhập hàng ngang"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 146,
+    "question": "Công việc nào dưới đây không nằm trong các bước của quá trình ủy quyền?",
+    "options": [
+      "Dự toán chi phí",
+      "Giao quyền hạn và các điều kiện cần thiết để thực hiện các nhiệm vụ đó.",
+      "Xác định kết quả mong muốn",
+      "Chọn người và giao nhiệm vụ"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 147,
+    "question": "Đối với tổ chức hoạt động trong môi trường cạnh tranh cao và công nghệ thay đổi nhanh, và sản xuất nhiều dòng sản phẩm khác biệt thì cơ cấu tổ chức hợp lý là",
+    "options": [
+      "Cơ cấu ma trận",
+      "Cơ cấu tổ chức theo sản phẩm",
+      "Cơ cấu trực tuyến",
+      "Cơ cấu chức năng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 148,
+    "question": "Khi công ty hoạt động trong môi trường toàn cầu thì hình thức chuyên môn hóa nào sau đây là phù hợp nhất?",
+    "options": [
+      "Chuyên môn hóa theo địa lý",
+      "Chuyên môn hóa theo sản phẩm",
+      "Chuyên môn hóa theo chức năng",
+      "Chuyên môn hóa theo khách hàng"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 149,
+    "question": "Tầm mức quản lý đề cập đến khái niệm nào sau đây",
+    "options": [
+      "Số lượng nhân viên thuộc cấp một người quản lý có thể giám sát một cách hiệu quả và hiệu năng",
+      "Khoảng thời gian cần thiết để truyền đạt thông tin thông qua chuỗi mệnh lệnh của người quản lý",
+      "Số lượng nhân viên thuộc cấp tuân thủ một mệnh lệnh quản lý",
+      "Mức độ quyền lực một người quản lý có được trong tổ chức"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 150,
+    "question": "Chức danh Đội trưởng trong một Công ty xây dựng là quản trị viên cấp nào?",
+    "options": [
+      "Quản trị viên cấp cơ sở",
+      "Quản trị viên cấp cao",
+      "Chưa xác định được",
+      "Quản trị viên cấp trung"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 151,
+    "question": "Trong quy trình thiết kế cơ cấu tổ chức, bước nào thực hiện trước bước xác định các hoạt động cần thiết.",
+    "options": [
+      "Xây dựng mục tiêu chiến lược",
+      "Thiết kế hệ thống thông tin quản lý",
+      "Xác định các hoạt động cần thiết",
+      "Xác định mối quan hệ giữa các bộ phận"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 152,
+    "question": "………… .. là quyền tự chủ trong quá trình ra quyết định và quyền đòi hỏi sự tuân thủ quyết định gắn liền với một vị trí quản lý nhất định",
+    "options": [
+      "Quyền hạn",
+      "Trách nhiệm",
+      "Thứ bậc",
+      "Trách nhiệm hoạt động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 153,
+    "question": "Ủy quyền đảm bảo nguyên tắc về tính tuyệt đối trong trách nhiệm",
+    "options": [
+      "Cấp dưới dám ra quyết định và chịu trách nhiệm chứ không đùn đẩy lại nhiệm vụ cho cấp trên",
+      "Cấp trên chịu trách nhiệm và ra quyết định hết",
+      "Cấp dưới tuyệt đối tuân thủ và không ra quyết định",
+      "Cấp dưới chịu trách nhiệm hoàn toàn, cấp trên không liên quan"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 154,
+    "question": "Đây không phải là vai trò của kế hoạch đã được duyệt của một tổ chức",
+    "options": [
+      "Thực hiện mục tiêu đã đề ra của tổ chức",
+      "Là cơ sở cho sự phối hợp giữa các đơn vị",
+      "Là căn cứ cho các hoạt động kiểm soát",
+      "Định hướng cho các hoạt động"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 155,
+    "question": "Nhóm bộ phận chế tạo máy tập thể thao vào một khu vực, may quần áo nam giới vào một bộ phận, và sản xuất mỹ phẩm vào một bộ phận khác là ví dụ minh họa cho hình thức hình thành bộ phận nào",
+    "options": [
+      "Theo sản phẩm.",
+      "Theo quá trình.",
+      "Theo địa lý.",
+      "Theo khách hàng."
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 156,
+    "question": "Quyền chính thức và hợp pháp của người ra quyết định là …………",
+    "options": [
+      "Quyền hành",
+      "Lãnh đạo",
+      "Ủy quyền",
+      "Trách nhiệm"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 157,
+    "question": "Trong cùng một điều kiện, tầm mức quản lý càng rộng, mô hình tổ chức càng",
+    "options": [
+      "Dân chủ",
+      "Hiệu quả",
+      "Có kết quả",
+      "Quan liêu"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 158,
+    "question": "Phát biểu nào sau đây không đúng trong một tổ chức",
+    "options": [
+      "Nhà quản trị cấp giữa cần có kỹ năng nhân sự cao hơn các nhà quản trị cấp cao và cấp cơ sở vì họ phải vừa tiếp xúc với cấp trên, vừa tiếp xúc với cấp dưới",
+      "Các nhà quản trị cấp cơ sở cần thiết phải có kỹ năng kỹ thuật, chuyên môn cao hơn các nhà quản trị cấp cao và cấp giữa vì họ phải gắn liền với những công việc mang tính chuyên môn nghiệp vụ",
+      "Cấp bậc quản trị càng cao thì kỹ năng tư duy càng cần phải cao, tức nhà quản trị cấp cao nhất thiết phải có kỹ năng tư duy, sáng tạo, nhận định, đánh giá cao hơn nhà quản trị cấp giữa và cơ sở",
+      "Cấp bậc quản trị càng cao thì kỹ năng kỹ thuật càng giảm dần tính quan trọng, tức nhà quản trị cấp cao thì không đòi hỏi phải có kỹ năng về các chuyên môn nghiệp vụ cao hơn nhà quản trị cấp giữa và cơ sở"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 159,
+    "question": "Mục đích của …....là lập ra một hệ thống chính thức gồm có những vai trò và nhiệm vụ mà mỗi con người phải thực hiện sao cho họ có thể cộng tác một cách tốt nhất với nhau trong quá trình thực hiện các mục tiêu của doanh nghiệp",
+    "options": [
+      "Chức năng Tổ chức",
+      "Chức năng Lãnh đạo",
+      "Chức năng Lập kế hoạch",
+      "Chức năng Kiểm tra"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  },
+  {
+    "id": 160,
+    "question": "Tầm hạn quản trị rộng hay hẹp tùy thuộc vào",
+    "options": [
+      "Trình độ của nhà quản trị, trình độ của nhân viên, và công việc",
+      "Trình độ của nhà quản trị",
+      "Công việc",
+      "Trình độ của nhân viên"
+    ],
+    "answer": 0,
+    "sourceAnswer": "a"
+  }
+]
